@@ -1,0 +1,1 @@
+[Repository](https://github.com/AnindyaMajumder/Portly) · [Architecture](https://github.com/AnindyaMajumder/Portly/blob/main/resources/ARCHITECTURE.md) · [Security](https://github.com/AnindyaMajumder/Portly/blob/main/SECURITY.md) · The repository files win over this wiki.
